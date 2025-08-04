@@ -1,0 +1,48 @@
+.background{
+        display: flex;
+        width: 100%;
+        height: 400px;
+        background-image: url(./about_images/about_counts.webp); 
+        background-size: cover; 
+        background-position: center top -300px; 
+        background-color: rgba(0, 0, 0, 0.9);
+        background-repeat: no-repeat;
+        gap: 1px;
+        justify-content: center;
+        
+    }
+    .overlay{
+        background-color: rgba(0, 0, 0, 0.9);
+    }
+    .card{
+        width: 220px;
+        padding: 20px;
+        text-align: center;
+        border-right: 1px solid #ccc;
+        margin: 5px;
+        box-shadow: none;
+        color: #ccc;
+    }
+    .card img{
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        margin-bottom: 10px;
+    }
+    .card h2{
+        margin: 10px 0 5px;
+        font-size: 18px;
+    }
+    .card p{
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+    .card button{
+        background-color: transparent;
+        color: #E1B168;
+        border: none;
+        cursor: pointer;
+    }
+    .card:last-child{
+        border-right: none;
+    }
